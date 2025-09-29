@@ -1,0 +1,11 @@
+# Ignore swap files
+*.swp
+*.swo
+*.un~ 
+# Ignore backup files
+*~
+# Ignore compiled python or lua bytecode
+*.pyc
+*.luac
+# Ignore logs or temp files
+*.log
