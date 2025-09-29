@@ -9,3 +9,4 @@
 *.luac
 # Ignore logs or temp files
 *.log
+*.json
